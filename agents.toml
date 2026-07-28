@@ -1,0 +1,31 @@
+[[agents]]
+id = "example-http"
+name = "Example HTTP Agent"
+enabled = true
+interval_secs = 15
+
+[agents.protocol]
+type = "http"
+url = "https://example.com"
+method = "GET"
+
+[[agents]]
+id = "json-placeholder"
+name = "JSON Placeholder API"
+enabled = true
+interval_secs = 30
+
+[agents.protocol]
+type = "http"
+url = "https://jsonplaceholder.typicode.com/posts/1"
+method = "GET"
+
+[[agents]]
+id = "hn-rss"
+name = "Hacker News RSS"
+enabled = true
+interval_secs = 60
+
+[agents.protocol]
+type = "rss"
+url = "https://news.ycombinator.com/rss"

@@ -1,0 +1,14 @@
+/target
+.DS_Store
+.env
+.idea/
+.gemini/
+.antigravitycli/
+data.db
+*.db-journal
+*.db-shm
+*.db-wal
+.session_token
+/data
+data.db.bak
+

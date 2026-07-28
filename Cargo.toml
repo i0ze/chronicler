@@ -1,0 +1,36 @@
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.dependencies]
+domain = { path = "crates/domain" }
+infrastructure = { path = "crates/infrastructure" }
+async-stream = "0.3.6"
+axum = { version = "0.8.9", features = ["http2"] }
+dotenvy = "0.15.7"
+futures-util = "0.3.32"
+pasetors = "0.7.8"
+serde = "1.0.228"
+thiserror = "2.0.18"
+tokio = { version = "1.52.1", features = ["full"] }
+tokio-stream = { version = "0.1.18", features = ["full"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+validator = { version = "0.20.0", features = ["derive"] }
+sqlx = { version = "0.8.6", features = ["sqlite", "runtime-tokio", "macros", "tls-rustls", "uuid"]}
+argon2 = { version = "0.5.3", features = ["password-hash", "std"]}
+async-trait = "0.1.89"
+axum-extra = { version = "0.12.6", features = ["cookie"]}
+uuid = { version = "1.23.1", features = ["fast-rng", "serde", "v7"]}
+jiff = { version = "0.2.24", features = ["serde"] }
+jiff-sqlx = { version = "0.1.1", features = ["sqlite"]}
+time = "0.3.47"
+reqwest = { version = "0.13.3", features = ["json"] }
+feed-rs = "2.3.1"
+toml = "1.1.2"
+tempfile = "3.27.0"
+axum-test = "20.0.0"
+moka = "0.12.15"
+dashmap = "6.1.0"
+url = "2.5.4"
+seahash = "4.1.0"

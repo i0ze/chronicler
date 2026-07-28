@@ -1,0 +1,32 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = { workspace = true }
+tokio = { workspace = true }
+futures-util = { workspace = true }
+async-stream = { workspace = true }
+sqlx = { workspace = true }
+domain = { workspace = true }
+infrastructure = { workspace = true }
+async-trait = { workspace = true }
+pasetors = { workspace = true }
+axum-extra = { workspace = true }
+serde = { workspace = true }
+serde_json = "1.0"
+reqwest = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+validator = { workspace = true }
+jiff = { workspace = true }
+uuid = { workspace = true }
+time = { workspace = true }
+dotenvy = "0.15.7"
+moka = { workspace = true, features = ["future"] }
+dashmap = { workspace = true }
+seahash = { workspace = true }
+
+[dev-dependencies]
+axum-test = { workspace = true }
